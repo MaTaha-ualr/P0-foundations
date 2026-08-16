@@ -1,0 +1,9 @@
+image: python:3.12-slim
+
+pipelines:
+  default:
+    - step:
+        name: Validate documentation
+        script:
+          - python tools/validate_docs.py
+          - python tools/build_guide.py --check
